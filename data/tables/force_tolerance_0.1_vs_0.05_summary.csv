@@ -1,0 +1,2 @@
+n_structures,mean_0.1,median_0.1,min_0.1,max_0.1,mean_0.05,median_0.05,min_0.05,max_0.05,mean_delta_0.05_minus_0.1,median_delta,min_delta,max_delta,n_0.05_higher,n_0.05_lower,n_unchanged,mean_ca_0.1,mean_ca_0.05,mean_delta_ca,mean_cc_0.1,mean_cc_0.05,mean_delta_cc,mean_aa_0.1,mean_aa_0.05,mean_delta_aa
+146,2.799300,2.099556,0.502053,9.104188,2.780414,2.047607,0.495390,9.582314,-0.018886,-0.001783,-1.157256,1.147685,69,77,0,2.923813,2.922899,-0.000914,2.687569,2.671723,-0.015846,2.664242,2.602434,-0.061808

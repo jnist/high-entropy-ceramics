@@ -1,0 +1,2 @@
+n_structures,mean_sqs,median_sqs,min_sqs,max_sqs,mean_random,median_random,min_random,max_random,mean_delta_sqs_minus_random,median_delta,min_delta,max_delta,n_sqs_higher,n_sqs_lower,n_unchanged,mean_ca_sqs,mean_ca_random,mean_delta_ca,mean_cc_sqs,mean_cc_random,mean_delta_cc,mean_aa_sqs,mean_aa_random,mean_delta_aa
+113,2.166755,1.871417,0.504577,9.779781,2.154494,1.861427,0.495390,9.582314,0.012261,0.011250,-0.741738,0.981475,65,48,0,2.276011,2.263378,0.012633,1.821051,1.800984,0.020067,2.314930,2.310359,0.004571
